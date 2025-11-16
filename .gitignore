@@ -1,0 +1,29 @@
+
+# Compiled output
+client/dist
+client/tmp
+
+# Node
+client/node_modules/*
+client/.env
+client/build/
+
+# IDEs and editors
+client/.vscode/
+
+# Angular-specific
+client/.angular/*
+
+
+
+
+
+
+# Node
+server/node_modules/
+server/public/
+server/.env
+server/build/
+
+# IDEs and editors
+server/.vscode/
